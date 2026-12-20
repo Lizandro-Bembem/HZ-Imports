@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HZ Imports | Moda masculina</title>
+<meta name="description" content="Moda masculina com estilo, qualidade e presença. Camisas, calças, relógios, bonés e perfumes na HZ Imports.">
+<meta name="theme-color" content="#0b0d0b">
+<link rel="icon" href="img/logo-marca.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HZ Imports">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="preload" href="fonts/montserrat-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<!-- Ícones e formato das folhas do trevo -->
+<svg class="oculto" aria-hidden="true">
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-conta" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4.4 4-6.5 8-6.5s7.200 2.100 8 6.500"/></symbol>
+  <symbol id="i-sacola" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M8.500 10.500V7a3.500 3.500 0 0 1 7 0v3.500"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <clipPath id="folha-1" clipPathUnits="objectBoundingBox"><path d="M1 .435C.968.190.831 0 .635 0C.433 0 .329.168.394.352C.179.319 0 .468 0 .668C0 .845.160.984.336 1L1 1Z"/></clipPath>
+  <clipPath id="folha-2" clipPathUnits="objectBoundingBox"><path transform="matrix(-1 0 0 1 1 0)" d="M1 .435C.968.190.831 0 .635 0C.433 0 .329.168.394.352C.179.319 0 .468 0 .668C0 .845.160.984.336 1L1 1Z"/></clipPath>
+  <clipPath id="folha-3" clipPathUnits="objectBoundingBox"><path transform="matrix(1 0 0 -1 0 1)" d="M1 .435C.968.190.831 0 .635 0C.433 0 .329.168.394.352C.179.319 0 .468 0 .668C0 .845.160.984.336 1L1 1Z"/></clipPath>
+  <clipPath id="folha-4" clipPathUnits="objectBoundingBox"><path transform="matrix(-1 0 0 -1 1 1)" d="M1 .435C.968.190.831 0 .635 0C.433 0 .329.168.394.352C.179.319 0 .468 0 .668C0 .845.160.984.336 1L1 1Z"/></clipPath>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio"><img src="img/logo-marca.svg" alt="" width="46" height="48">HZ Imports</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#categorias">Categorias</a><a href="#sobre">Sobre a loja</a><a href="#contato">Contato</a>
+    </nav>
+    <div class="acoes">
+      <button class="icone" data-acao="buscar" aria-label="Buscar produtos"><svg><use href="#i-busca"/></svg></button>
+      <button class="icone so-largo" data-abre="conta" aria-label="Entrar ou criar conta"><svg><use href="#i-conta"/></svg></button>
+      <button class="icone" data-abre="sacola" aria-label="Abrir sacola"><svg><use href="#i-sacola"/></svg><span class="contador" hidden></span></button>
+      <button class="icone so-estreito" data-abre="menu" aria-label="Abrir menu"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+  <section class="hero" id="inicio">
+    <div class="cena" aria-hidden="true">
+      <img class="letreiro" src="img/logo.svg" alt="" width="665" height="690">
+      <div class="cabide"><img src="img/camiseta-hero.webp" alt="" width="810" height="1213"></div>
+    </div>
+    <div class="hero-texto">
+      <h1><span class="palavra">A</span> <span class="palavra" style="--p:1">loja</span> <span class="palavra" style="--p:2">que</span> <span class="palavra" style="--p:3">te</span> <em class="palavra" style="--p:4">representa.</em></h1>
+      <p>Moda masculina com estilo, qualidade e presença, da camiseta ao relógio.</p>
+      <div class="linha-botoes">
+        <a class="botao" href="#produtos">Ver produtos</a>
+        <a class="botao vazado" data-instagram>Ver no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-destaques">
+    <div class="cabeca">
+      <h2 id="t-destaques">Destaques da <em>semana</em></h2>
+      <a class="seta revela" href="#produtos">Ver tudo</a>
+    </div>
+    <div class="grade" id="destaques"></div>
+  </section>
+
+  <section class="categorias" id="categorias" aria-labelledby="t-categorias">
+    <div>
+      <h2 id="t-categorias">Compre por <em>categoria</em></h2>
+      <p class="revela">Escolha uma categoria para ver as peças.</p>
+    </div>
+    <div class="trevo revela" id="trevo"></div>
+  </section>
+
+  <section class="secao" id="produtos" aria-labelledby="t-produtos">
+    <div class="cabeca">
+      <h2 id="t-produtos"><em>Produtos</em></h2>
+      <p class="aviso revela" data-demo>Vitrine demonstrativa: produtos, fotos e preços são exemplos.</p>
+    </div>
+    <div class="filtros">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <div class="busca revela">
+        <svg aria-hidden="true"><use href="#i-busca"/></svg>
+        <input id="busca" type="search" placeholder="Buscar camiseta, relógio…" aria-label="Buscar produtos" autocomplete="off">
+      </div>
+      <select id="ordem" class="revela" aria-label="Ordenar produtos">
+        <option value="">Ordem da loja</option>
+        <option value="menor">Menor preço</option>
+        <option value="maior">Maior preço</option>
+      </select>
+    </div>
+    <p class="total" id="total" role="status"></p>
+    <div class="grade" id="catalogo"></div>
+  </section>
+
+  <section class="secao beneficios" aria-labelledby="t-beneficios">
+    <h2 id="t-beneficios">Por que comprar na <em>HZ Imports</em></h2>
+    <dl id="beneficios"></dl>
+  </section>
+
+  <section class="sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="sobre-texto">
+      <h2 id="t-sobre">Estilo, qualidade e <em>presença.</em></h2>
+      <div class="revela">
+      <p>A HZ Imports é uma loja de moda masculina para quem quer se vestir bem sem complicação. Camiseta, polo, bermuda, boné, relógio, corrente e perfume: o look inteiro em um lugar só.</p>
+      <p>Passe na loja, chame a gente ou escolha por aqui.</p>
+      <p><strong data-campo="endereco"></strong></p>
+      </div>
+    </div>
+    <!-- IMAGENS TEMPORÁRIAS: troque os src abaixo pelas fotos oficiais da HZ Imports.
+         1) letreiro ou fachada com a logo  2) a 4) roupas e acessórios da loja (800x960). -->
+    <div class="mural">
+      <div class="mural-logo revela"><img src="img/logo.svg" alt="Logo da HZ Imports" width="665" height="690" loading="lazy"></div>
+      <img class="revela" src="img/camisa-social.webp" alt="Camisas sociais dobradas sobre madeira" width="800" height="960" loading="lazy">
+      <img class="revela" src="img/camiseta-preta.webp" alt="Homem de óculos escuros e camiseta preta" width="800" height="960" loading="lazy">
+      <img class="revela" src="img/carteira.webp" alt="Carteira de couro marrom" width="800" height="960" loading="lazy">
+      <p class="miudo" data-demo>Fotos temporárias, só para demonstração.</p>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-depoimentos">
+    <div class="cabeca">
+      <h2 id="t-depoimentos">O que dizem nossos <em>clientes</em></h2>
+      <p class="aviso revela" data-demo>Depoimentos fictícios, só para demonstração.</p>
+    </div>
+    <div class="depoimentos" id="depoimentos"></div>
+  </section>
+
+  <div class="faixa">
+    <div class="trilho" id="faixa"><ul><li>HZ Imports</li><li>Estilo</li><li>Novidades</li><li>Presença</li><li>Qualidade</li><li>Do boné ao relógio</li><li>Atitude</li><li>Seu próximo look</li></ul></div>
+  </div>
+
+  <section class="contato" id="contato" aria-labelledby="t-contato">
+    <div>
+      <h2 id="t-contato">Fale com a <em>HZ Imports</em></h2>
+      <p class="revela">As novidades saem primeiro no Instagram.</p>
+      <a class="botao revela" data-instagram>Seguir @hzimports__</a>
+      <dl class="canais revela">
+        <div><dt>Telefone</dt><dd data-campo="telefone"></dd></div>
+        <div><dt>E-mail</dt><dd data-campo="email"></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <img src="img/logo.svg" alt="HZ Imports, moda masculina" width="120" height="125" loading="lazy">
+  <nav aria-label="Rodapé">
+    <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#categorias">Categorias</a><a href="#sobre">Sobre a loja</a><a href="#contato">Contato</a>
+  </nav>
+  <div class="rodape-contato">
+    <a data-instagram>Instagram: @hzimports__</a>
+    <span data-campo="telefone"></span><span data-campo="email"></span><span data-campo="endereco"></span>
+  </div>
+  <p class="miudo">© <span id="ano"></span> HZ Imports. <span data-demo>Site demonstrativo: não processa pagamentos nem cria contas.</span></p>
+</footer>
+
+<dialog id="menu" class="painel" aria-label="Menu">
+  <button class="icone fechar" data-fecha aria-label="Fechar menu"><svg><use href="#i-fechar"/></svg></button>
+  <nav aria-label="Menu">
+    <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#categorias">Categorias</a><a href="#sobre">Sobre a loja</a><a href="#contato">Contato</a>
+  </nav>
+  <button class="botao" data-abre="conta">Entrar ou criar conta</button>
+</dialog>
+
+<dialog id="sacola" class="painel claro" aria-labelledby="t-sacola">
+  <button class="icone fechar" data-fecha aria-label="Fechar sacola"><svg><use href="#i-fechar"/></svg></button>
+  <h2 id="t-sacola">Sua sacola</h2>
+  <div id="sacola-corpo"></div>
+</dialog>
+
+<dialog id="produto" class="modal largo" aria-labelledby="t-produto"></dialog>
+
+<dialog id="conta" class="modal" aria-label="Conta do cliente">
+  <button class="icone fechar" data-fecha aria-label="Fechar conta"><svg><use href="#i-fechar"/></svg></button>
+
+  <form data-tela="entrar" novalidate>
+    <h2>Entrar</h2>
+    <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+    <label>Senha<input name="senha" type="password" autocomplete="current-password"></label>
+    <button class="texto" type="button" data-tela-ir="recuperar">Esqueci minha senha</button>
+    <button class="botao">Entrar</button>
+    <p class="troca">Ainda não tem conta? <button class="texto" type="button" data-tela-ir="criar">Criar conta</button></p>
+  </form>
+
+  <form data-tela="criar" novalidate hidden>
+    <h2>Criar conta</h2>
+    <label>Nome<input name="nome" autocomplete="name"></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+    <label>Telefone com DDD<input name="telefone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000"></label>
+    <label>Senha<input name="novaSenha" type="password" autocomplete="new-password" placeholder="Pelo menos 8 caracteres"></label>
+    <button class="botao">Criar conta</button>
+    <p class="troca">Já tem conta? <button class="texto" type="button" data-tela-ir="entrar">Entrar</button></p>
+  </form>
+
+  <form data-tela="recuperar" novalidate hidden>
+    <h2>Recuperar senha</h2>
+    <fieldset>
+      <legend>Por onde você quer recuperar?</legend>
+      <label class="opcao"><input type="radio" name="canal" value="email" checked>E-mail</label>
+      <label class="opcao"><input type="radio" name="canal" value="telefone">Telefone</label>
+    </fieldset>
+    <label data-canal="email">E-mail da conta<input name="email" type="email" autocomplete="email"></label>
+    <label data-canal="telefone" hidden>Telefone da conta, com DDD<input name="telefone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" disabled></label>
+    <button class="botao">Continuar</button>
+    <p class="troca"><button class="texto" type="button" data-tela-ir="entrar">Voltar para entrar</button></p>
+  </form>
+
+  <p class="retorno" role="status"></p>
+  <p class="miudo">Tela demonstrativa. Nada do que você digitar é salvo ou enviado.</p>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+<noscript><p class="sem-js">Ative o JavaScript para ver os produtos e usar a sacola.</p></noscript>
+</body>
+</html>
